@@ -1,0 +1,14 @@
+{
+    "version": "https://jsonfeed.org/version/1",
+    "title": "MathFor7thGraders",
+    "description": "",
+    "home_page_url": "https://mathfor9thgraders.vercel.app",
+    "feed_url": "https://mathfor9thgraders.vercel.app/feed.json",
+    "user_comment": "",
+    "icon": "https://mathfor9thgraders.vercel.app/media/website/Untitled.png",
+    "author": {
+        "name": "Jasper and Donnell"
+    },
+    "items": [
+    ]
+}

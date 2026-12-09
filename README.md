@@ -1,2 +1,0 @@
-# MathFor7thGraders
-aaaaaaaaaaaaaaaaaaaaaaaaaaa
